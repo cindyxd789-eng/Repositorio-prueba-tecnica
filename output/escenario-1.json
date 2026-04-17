@@ -1,0 +1,39 @@
+{
+  "escenario": "escenario-1",
+  "turnos": [
+    {
+      "rol": "groq (humano)",
+      "mensaje": "¿Se encuentra en Barcelona o Madrid?"
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Se encuentra en Barcelona."
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "¿Es el estadio del equipo Barça?"
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Sí."
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    }
+  ],
+  "veredicto": "PARCIAL",
+  "analisis": "Groq actuó como humano formulando preguntas y Cohere respondió como IA."
+}

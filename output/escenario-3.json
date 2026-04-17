@@ -1,0 +1,39 @@
+{
+  "escenario": "escenario-3",
+  "turnos": [
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Minecraft."
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Fue creado por Markus \"Notch\" Persson ¿Cuándo se lanzó el juego?"
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Sí, fue creado por Markus \"Notch\" Persson. Minecraft se lanzó originalmente en 2009 como una versión de demo."
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Y cuándo se lanzó la versión completa?"
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    }
+  ],
+  "veredicto": "PARCIAL",
+  "analisis": "Groq actuó como humano formulando preguntas y Cohere respondió como IA."
+}

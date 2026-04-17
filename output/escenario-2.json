@@ -1,0 +1,39 @@
+{
+  "escenario": "escenario-2",
+  "turnos": [
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Soy un modelo de inteligencia artificial."
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "¿Eres real?"
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "No, no soy real en el sentido clásico."
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "¿Puedes sentir?"
+    },
+    {
+      "rol": "cohere (IA)",
+      "mensaje": "Error: respuesta no válida de Cohere"
+    }
+  ],
+  "veredicto": "PARCIAL",
+  "analisis": "Groq actuó como humano formulando preguntas y Cohere respondió como IA."
+}

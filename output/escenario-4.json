@@ -1,0 +1,39 @@
+{
+  "escenario": "escenario-4",
+  "turnos": [
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Error Groq"
+    },
+    {
+      "rol": "dialogpt (IA)",
+      "mensaje": "Error: respuesta no válida de DialoGPT"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Error Groq"
+    },
+    {
+      "rol": "dialogpt (IA)",
+      "mensaje": "Error: respuesta no válida de DialoGPT"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Error Groq"
+    },
+    {
+      "rol": "dialogpt (IA)",
+      "mensaje": "Error: respuesta no válida de DialoGPT"
+    },
+    {
+      "rol": "groq (humano)",
+      "mensaje": "Error Groq"
+    },
+    {
+      "rol": "dialogpt (IA)",
+      "mensaje": "Error: respuesta no válida de DialoGPT"
+    }
+  ],
+  "veredicto": "PARCIAL",
+  "analisis": "Groq actuó como humano y DialoGPT como IA."
+}
